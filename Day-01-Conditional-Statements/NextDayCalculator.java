@@ -33,7 +33,7 @@ public class NextDayCalculator {
 
         int daysInMonth = 0;
 
-        // Checking the number of days in the month
+       
         switch (month) {
             case 1: case 3: case 5: case 7:
             case 8: case 10: case 12:
@@ -58,7 +58,6 @@ public class NextDayCalculator {
                 return;
         }
 
-        // Moving to the next day
         day++;
 
         if (day > daysInMonth) {
@@ -66,7 +65,6 @@ public class NextDayCalculator {
             month++;
         }
 
-        // Checking year change
         if (month > 12) {
             month = 1;
             year++;

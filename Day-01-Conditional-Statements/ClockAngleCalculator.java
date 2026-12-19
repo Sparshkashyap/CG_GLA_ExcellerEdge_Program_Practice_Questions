@@ -29,17 +29,16 @@ public class ClockAngleCalculator {
         int hour = 3;
         int minute = 30;
 
-        // Calculating hour hand position
         double hourAngle = (hour % 12) * 30
                            + minute * 0.5;
 
-        // Calculating minute hand position
+
         double minuteAngle = minute * 6;
 
-        // Finding the difference
+    
         double angle = Math.abs(hourAngle - minuteAngle);
 
-        // Finding the smaller angle
+        
         if (angle > 180) {
             angle = 360 - angle;
         }
