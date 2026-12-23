@@ -31,6 +31,8 @@ public class PascalsTriangle {
 
         int rows = 5;
 
+        int col = 6;
+
         int[][] triangle = new int[rows][rows];
 
     }
