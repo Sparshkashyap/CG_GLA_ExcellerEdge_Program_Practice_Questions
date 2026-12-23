@@ -1,435 +1,327 @@
 # BridgeLabz Training Practice Questions
 
-This repository contains my Java programming practice solutions as part of the **Capgemini ExcellerEdge / BridgeLabz Training Program**.
+This repository contains my Java programming practice solutions completed as part of the **Capgemini ExcellerEdge / BridgeLabz Training Program**.
 
-I am solving these questions to improve my programming fundamentals, logical thinking, and problem-solving skills using Java.
+The repository is organized day-wise. Each Java file contains a practice problem and its solution. These exercises help me strengthen Java fundamentals, logical thinking, and problem-solving skills.
 
-## 📚 Practice Questions
+## Repository Contents
 
-# Day 1: Conditional Statements
+| Day | Topic | Programs |
+|---|---|---:|
+| Day 1 | Conditional Statements | 4 |
+| Day 2 | Control Flow and Conditional Statements | 4 |
+| Day 3 | Conditional and Number-Based Questions | 4 |
+| Day 4 | Calculation and Problem-Solving Questions | 3 |
+| Day 5 | Arrays and Matrix Operations | 4 |
+| **Total** | | **19** |
+
+---
+
+## Day 1: Conditional Statements
 
 ### 1. Annual Personal Income Tax Progressive Slab Calculator
+**File:** `IncomeTaxCalculator.java`
 
-**Description:**
-
-A Java program to calculate annual income tax based on four progressive tax slabs.
-
-**Requirements:**
-- Income up to ₹3,00,000: 0% tax.
-- Income from ₹3,00,001 to ₹7,00,000: 5% tax.
-- Income from ₹7,00,001 to ₹12,00,000: 10% tax.
-- Income above ₹12,00,000: 15% tax.
-- Add 4% health and education cess to the base tax.
-- Calculate total tax and net take-home income.
-
-**Sample Input:**
-```text
-Annual Taxable Income: Rs 1400000.00
-```
-
-**Expected Output:**
-```text
-Base Tax       : Rs 100000.00
-Cess (4%)      : Rs 4000.00
-Total Tax      : Rs 104000.00
-Net Take-Home  : Rs 1296000.00
-```
-
-**Java File:** `AnnualIncomeTaxCalculator.java`
-
----
+Calculates annual income tax using progressive tax slabs:
+- First ₹3,00,000: 0%
+- Next ₹4,00,000: 5%
+- Next ₹5,00,000: 10%
+- Income above ₹12,00,000: 15%
+- Adds 4% health and education cess to the base tax.
+- Calculates total tax and net take-home income.
 
 ### 2. Freight Cargo Multi-Zone Distance and Hazard Tariff
+**File:** `FreightCalculator.java`
 
-**Description:**
-
-A Java program to calculate cargo transportation charges based on destination zone, shipment weight, hazardous material, and priority delivery.
-
-**Requirements:**
-- North (N): ₹12 per kg.
-- South (S): ₹15 per kg.
-- East (E): ₹18 per kg.
-- West (W): ₹14 per kg.
-- Add a 10% heavy-load fee if weight exceeds 50 kg.
-- Add ₹500 safety charges for hazardous cargo.
-- Apply a 1.25 multiplier for priority overnight delivery.
-
-**Sample Input:**
-```text
-Zone: E
-Weight: 60 kg
-Hazardous: Yes
-Priority: Yes
-```
-
-**Expected Output:**
-```text
-Zone Base Charge  : Rs 1080.00
-Heavy Fee (10%)   : Rs 108.00
-Hazard Escort Fee : Rs 500.00
-Priority Total    : Rs 2110.00
-```
-
-**Java File:** `FreightCalculator.java`
-
----
+Calculates freight charges based on destination zone and shipment details:
+- North (N): ₹12/kg
+- South (S): ₹15/kg
+- East (E): ₹18/kg
+- West (W): ₹14/kg
+- Adds a 10% heavy-load fee when weight exceeds 50 kg.
+- Adds ₹500 for hazardous cargo.
+- Applies a 1.25 multiplier for priority overnight delivery.
 
 ### 3. Calendar Next-Day Date Rollover Calculator
+**File:** `NextDayCalculator.java`
 
-**Description:**
-
-A Java program to calculate the next calendar date by considering the number of days in each month, leap years, and year changes.
-
-**Requirements:**
-- Handle months having 30 and 31 days.
-- Check leap years for February.
-- Handle February with 28 or 29 days.
-- Move to the next month when the current month ends.
-- Move to the next year after December 31.
-
-**Sample Input:**
-```text
-Current Date: 28-02-2024
-```
-
-**Expected Output:**
-```text
-Next Date: 29-02-2024
-```
-
-**Java File:** `NextDayCalculator.java`
-
----
+Calculates the next calendar date from a given day, month, and year. Handles:
+- Months with 30 and 31 days.
+- Leap years and February's 28 or 29 days.
+- Month changes and year rollover after December 31.
 
 ### 4. Clock Angle Between Hour and Minute Hands
+**File:** `ClockAngleCalculator.java`
 
-**Description:**
-
-A Java program to calculate the smaller angle between the hour hand and minute hand of an analog clock.
-
-**Requirements:**
-- Minute hand moves 6 degrees per minute.
-- Hour hand moves 30 degrees per hour.
-- Hour hand also moves 0.5 degrees per minute.
-- Calculate the absolute difference between both hand positions.
-- Return the smaller angle between 0 and 180 degrees.
-
-**Sample Input:**
-```text
-Time: 3:30
-```
-
-**Expected Output:**
-```text
-Smaller Hand Angle at 3:30 -> 75.0 degrees
-```
-
-**Java File:** `ClockAngleCalculator.java`
+Calculates the smaller angle between the hour and minute hands of an analog clock:
+- Minute hand movement: 6 degrees per minute.
+- Hour hand movement: 30 degrees per hour and 0.5 degrees per minute.
+- Returns the smaller angle between 0 and 180 degrees.
 
 ---
 
-# Day 2: Control Flow and Conditional Statements
+## Day 2: Control Flow and Conditional Statements
 
 ### 5. Three-Factor Loan Approval Risk Tier Screener
+**File:** `LoanApprovalChecker.java`
 
-**Description:**
-
-A Java program to classify loan applications based on credit score, annual income, and monthly debt-to-income ratio.
-
-**Requirements:**
+Classifies a loan application using credit score, annual income, and debt-to-income percentage:
 - Credit score below 600: Rejected.
-- Credit score 750 or above with debt ratio up to 40%: Prime Approval (9.0%).
-- Credit score between 600 and 749 with debt ratio up to 35% and income of at least ₹4,00,000: Standard Approval (11.5%).
-- All other combinations: Manual Review.
-- Follow the priority order of loan screening rules.
-
-**Sample Input:**
-```text
-Credit Score: 780
-Annual Income: 900000
-Debt Ratio: 32
-```
-
-**Expected Output:**
-```text
-Loan Decision: Approved (Prime 9.0%)
-```
-
-**Java File:** `LoanApprovalChecker.java`
-
----
+- Score of 750 or above with debt ratio up to 40%: Prime Approval (9.0%).
+- Score from 600 to 749, debt ratio up to 35%, and income of at least ₹4,00,000: Standard Approval (11.5%).
+- Other combinations: Manual Review.
 
 ### 6. Quadratic Equation Roots Nature and Value Finder
+**File:** `QuadraticEquationSolver.java`
 
-**Description:**
-
-A Java program to calculate the discriminant of a quadratic equation and determine the nature and values of its roots.
-
-**Requirements:**
-- Calculate the discriminant using the given coefficients.
-- If D is greater than 0, calculate two distinct real roots.
-- If D equals 0, calculate one repeated real root.
-- If D is less than 0, display Complex (No Real Roots).
-- Display the discriminant and real roots up to two decimal places.
-- Ensure that coefficient `a` is not zero.
-
-**Sample Input:**
-```text
-Coefficients: a = 1, b = -5, c = 6
-```
-
-**Expected Output:**
-```text
-Discriminant: 1.00 | Nature: Two Real Roots
-Root 1: 3.00 | Root 2: 2.00
-```
-
-**Java File:** `QuadraticEquationSolver.java`
-
----
+Calculates the discriminant of a quadratic equation and identifies its roots:
+- Discriminant greater than 0: Two distinct real roots.
+- Discriminant equal to 0: One repeated real root.
+- Discriminant less than 0: Complex roots, with no real roots.
+- Checks that coefficient `a` is not zero.
 
 ### 7. Hotel Room Tariff With Season, Weekend & Breakfast Rules
+**File:** `HotelRoomTariffCalculator.java`
 
-**Description:**
-
-A Java program to calculate hotel room charges based on room type, season, weekend booking, breakfast, and number of nights.
-
-**Requirements:**
+Calculates a hotel bill using room type, season, weekend booking, breakfast, and number of nights:
 - Standard (S): ₹2,500 per night.
 - Deluxe (D): ₹4,000 per night.
 - Suite (U): ₹7,000 per night.
-- Add 25% to the base rate during peak season.
-- Add ₹500 per night for weekend bookings.
-- Add ₹350 per night for breakfast.
-- Calculate the final bill based on the total number of nights.
-
-**Sample Input:**
-```text
-Room: D
-Nights: 3
-Peak Season: Yes
-Weekend: Yes
-Breakfast: Yes
-```
-
-**Expected Output:**
-```text
-Nightly Rate : Rs 5850.00
-3-Night Total: Rs 17550.00
-```
-
-**Java File:** `HotelRoomTariffCalculator.java`
-
----
+- Peak season: 25% addition to the base rate.
+- Weekend: ₹500 extra per night.
+- Breakfast: ₹350 extra per night.
 
 ### 8. Warehouse Four-Corner Overlap Rectangle Checker
+**File:** `RectangleOverlapChecker.java`
 
-**Description:**
-
-A Java program to determine whether two rectangular areas overlap and calculate their overlapping area.
-
-**Requirements:**
-- Accept coordinates of two rectangles.
-- Calculate overlapping width and height.
-- Check whether both width and height are greater than zero.
-- Display whether the rectangles overlap.
-- Calculate the overlapping area in square meters.
-- Display zero area if the rectangles do not overlap.
-
-**Sample Input:**
-```text
-Zone 1: 0 0 5 5
-Zone 2: 3 3 8 8
-```
-
-**Expected Output:**
-```text
-Zones Overlap: Yes | Overlap Area: 4.0 sq.m
-```
-
-**Java File:** `RectangleOverlapChecker.java`
+Checks whether two axis-aligned rectangular zones overlap and calculates their overlapping area:
+- Calculates the overlapping width and height from the rectangle coordinates.
+- An overlap exists only when both dimensions are greater than zero.
+- Displays the overlap area, or zero when the rectangles do not overlap.
 
 ---
 
-# Day 3: Arrays and Matrix Operations
+## Day 3: Conditional and Number-Based Questions
+
+### 9. Smart Thermostat Seasonal Energy Mode Selector
+**File:** `SmartThermostatCalculator.java`
+
+Selects an air-conditioning mode based on the season and current room temperature.
+
+**Summer (S):**
+- Above 28°C: High Cool.
+- 23°C to 28°C: Eco Cool.
+- Below 23°C: Fan Only.
+
+**Winter (W):**
+- Below 16°C: High Heat.
+- 16°C to 22°C: Eco Heat.
+- Above 22°C: Fan Only.
+
+### 10. Combined Access Rights Checker
+**File:** `AccessRightsChecker.java`
+
+Checks three permissions independently using numeric flags and the bitwise AND (`&`) operator:
+- View = 1
+- Edit = 2
+- Delete = 4
+
+### 11. University Ending Score & Honors Standing Converter
+**File:** `UniversityScoreCalculator.java`
+
+Accepts marks for three subjects and calculates the percentage, score out of 10, and academic standing:
+- Any subject below 40: Fail.
+- Score of 8.5 or above with every subject at least 50: First Division with Distinction.
+- Score of 6.0 or above: First Division.
+- Applies the remaining pass/fail conditions in the program.
+
+### 12. Water Supply Meter Tiered Commercial Bill
+**File:** `WaterBillCalculator.java`
+
+Calculates a commercial water bill using progressive usage slabs:
+- First 20 kL: ₹15 per kL.
+- Next 30 kL: ₹28 per kL.
+- Above 50 kL: ₹42 per kL.
+- Usage below 15 kL: ₹100 rebate.
+- Usage above 60 kL: 12% levy on the usage charge.
+
+---
+
+## Day 4: Calculation and Problem-Solving Questions
+
+### 13. Exact Change Coin & Note Minimum Breakdown
+**File:** `ChangeCalculator.java`
+
+Calculates the change returned after a purchase using Indian currency denominations:
+- ₹500, ₹200, ₹100, ₹50, ₹20, ₹10, ₹5, ₹2, and ₹1.
+- Uses the largest denominations first to calculate the minimum number of notes and coins.
+- Handles cases where the amount paid is less than the fare.
+
+### 14. Train Arrival 24-Hour Time Addition With Day Wrap
+**File:** `TrainArrivalCalculator.java`
+
+Calculates a train's arrival time using departure hour, departure minute, and journey duration:
+- Converts the departure time into total minutes.
+- Adds the journey duration.
+- Calculates the number of days crossed.
+- Displays the arrival time in `HH:MM` format.
+
+### 15. Parcel Delivery Priority Lane Score Assigner
+**File:** `ParcelPriorityCalculator.java`
+
+Calculates a parcel priority score using delivery conditions:
+- Fragile: +40 points.
+- Perishable: +50 points.
+- Express: +30 points.
+- Distance above 200 km: +20 points.
+- Assigns a priority tier based on the final score.
+
+---
+
+## Day 5: Arrays and Matrix Operations
 
 ### 1. Spiral Clockwise 3x3 Warehouse Shelf Walk
+**File:** `SpiralMatrixTraversal.java`
 
-**Description:**
-
-Inside a 3-by-3 square shelf grid (`[[1,2,3],[4,5,6],[7,8,9]]`), inventory drone Zippy inspects every bin strictly along a clockwise inward spiral.
-
-Track top, bottom, left, and right boundaries narrowing inward until every cell has been visited once.
-
-**Requirements:**
-- Sweep the top row from left to right.
-- Sweep the right column from top to bottom.
-- Sweep the bottom row from right to left.
-- Sweep the left column from bottom to top.
-- Shrink the boundaries after each traversal.
-- Print all 9 visited bin numbers in spiral order.
-
-**Sample Input:**
-```text
-3x3 Grid: [[1, 2, 3], [4, 5, 6], [7, 8, 9]]
-```
-
-**Expected Output:**
-```text
-Spiral Order: [1, 2, 3, 6, 9, 8, 7, 4, 5]
-```
-
-**Java File:** `SpiralMatrixTraversal.java`
-
----
+Traverses a 3x3 matrix in clockwise inward spiral order:
+- Moves across the top row, down the right column, across the bottom row in reverse, and up the left column.
+- Shrinks the matrix boundaries after each traversal.
+- Prints each cell once in spiral order.
 
 ### 2. Grid 90-Degree Clockwise Floor Plan Rotator
+**File:** `MatrixRotation.java`
 
-**Description:**
-
-Architect Diya rotates a 3-by-3 floor-plan grid (`[[1,2,3],[4,5,6],[7,8,9]]`) exactly 90 degrees clockwise so the top entrance faces right instead.
-
-Swap row and column positions, then reverse every row left-to-right to achieve a 90-degree clockwise rotation in place.
-
-**Requirements:**
-- First flip the matrix across its main diagonal (transpose).
-- Then reverse every row from left to right.
-- Perform the rotation in place.
-- Display all 3 rotated rows.
-
-**Sample Input:**
-```text
-Original: [[1, 2, 3], [4, 5, 6], [7, 8, 9]]
-```
-
-**Expected Output:**
-```text
-Rotated 90 Clockwise:
-[7, 4, 1]
-[8, 5, 2]
-[9, 6, 3]
-```
-
-**Java File:** `MatrixRotation.java`
-
----
+Rotates a 3x3 matrix 90 degrees clockwise in place:
+- Transposes the matrix across its main diagonal.
+- Reverses each row from left to right.
+- Prints the rotated matrix.
 
 ### 3. Terrain Map Saddle-Point Lookout Spotter
+**File:** `SaddlePointFinder.java`
 
-**Description:**
+Searches a 3x3 elevation matrix for a saddle point:
+- Finds the minimum value in each row.
+- Checks whether that value is also the maximum in its column.
+- Prints the value and its 1-based row and column position.
 
-Hiker Arjun searches a 3-by-3 elevation grid (`[[3,7,8],[9,11,13],[15,16,17]]`) for a special saddle lookout, a point that is strictly the lowest elevation in its own row and simultaneously the highest elevation in its own column.
+### 4. Number Triangle Pascal Rows Builder (5 Rows)
+**File:** `PascalsTriangle.java`
 
-Check each row's minimum value and verify whether that exact cell is also the maximum in its column.
-
-**Requirements:**
-- Find the minimum value in each row.
-- Verify whether that value is the maximum in its column.
-- The cell must satisfy both conditions.
-- Print the saddle point value and its 1-based row and column position.
-
-**Sample Input:**
-```text
-Grid: [[3, 7, 8], [9, 11, 13], [15, 16, 17]]
-```
-
-**Expected Output:**
-```text
-Saddle Point: 15 at (Row 3, Col 1)
-```
-
-**Java File:** `SaddlePointFinder.java`
+Generates and prints the first five rows of Pascal's triangle:
+- Every row starts and ends with 1.
+- Each inner value is the sum of the two values directly above it.
 
 ---
 
-## 🛠️ Technologies Used
+## Technologies and Concepts
 
 - Java
-- Object-Oriented Programming Fundamentals
-- Conditional Statements (if-else)
-- Switch Statements
-- Nested Conditional Statements
-- Arithmetic Operations
-- Mathematical Functions
-- Scanner Class
-- Arrays and 2D Arrays
-- Matrix Traversal and Rotation
+- `Scanner` for user input
+- Conditional statements (`if-else`)
+- `switch` statements
+- Loops and nested loops
+- Arithmetic and mathematical operations
+- Bitwise operators
+- Date and time calculations
+- Arrays and two-dimensional arrays
+- Matrix traversal and rotation
+- Basic problem-solving and logical thinking
 - Git and GitHub
 
-## 📁 Project Structure
+---
+
+## Project Structure
 
 ```text
-BridgeLab_Practice_Questions/
+CG_GLA_ExcellerEdge_Program_Practice_Questions/
 │
 ├── Day-01-Conditional-Statements/
-│   ├── AnnualIncomeTaxCalculator.java
+│   ├── ClockAngleCalculator.java
 │   ├── FreightCalculator.java
-│   ├── NextDayCalculator.java
-│   └── ClockAngleCalculator.java
+│   ├── IncomeTaxCalculator.java
+│   └── NextDayCalculator.java
 │
 ├── Day-02-Control-Flow-and-Conditional-Statements/
+│   ├── HotelRoomTariffCalculator.java
 │   ├── LoanApprovalChecker.java
 │   ├── QuadraticEquationSolver.java
-│   ├── HotelRoomTariffCalculator.java
 │   └── RectangleOverlapChecker.java
 │
-├── Day-03-Arrays-and-Matrix-Operations/
-│   ├── SpiralMatrixTraversal.java
+├── Day-03-Conditional-and-based-Questions/
+│   ├── AccessRightsChecker.java
+│   ├── SmartThermostatCalculator.java
+│   ├── UniversityScoreCalculator.java
+│   └── WaterBillCalculator.java
+│
+├── Day-04-Conditionls/
+│   ├── ChangeCalculator.java
+│   ├── ParcelPriorityCalculator.java
+│   └── TrainArrivalCalculator.java
+│
+├── Day-05/
 │   ├── MatrixRotation.java
-│   └── SaddlePointFinder.java
+│   ├── PascalsTriangle.java
+│   ├── SaddlePointFinder.java
+│   └── SpiralMatrixTraversal.java
 │
 └── README.md
 ```
 
-## ▶️ How to Run the Programs
+*The folder names above match the uploaded repository. They can be renamed later, but the README should be updated if the folders are changed.*
 
-**Step 1: Clone the repository.**
+---
+
+## How to Run a Java Program
+
+1. Clone the repository:
 
 ```bash
 git clone https://github.com/Sparshkashyap/CG_GLA_ExcellerEdge_Program_Practice_Questions.git
 ```
 
-**Step 2: Open the project folder.**
+2. Open the repository folder:
 
 ```bash
 cd CG_GLA_ExcellerEdge_Program_Practice_Questions
 ```
 
-**Step 3: Open the required day folder.**
+3. Move into the folder containing the program. For example:
 
 ```bash
-cd Day-03-Arrays-and-Matrix-Operations
+cd Day-05
 ```
 
-**Step 4: Compile the Java file.**
+4. Compile the Java file:
 
 ```bash
 javac SpiralMatrixTraversal.java
 ```
 
-**Step 5: Execute the program.**
+5. Run the compiled class:
 
 ```bash
 java SpiralMatrixTraversal
 ```
 
-Follow the same process to run the other Java programs. Replace the filename and class name with the program you want to execute.
+To run another program, use its corresponding `.java` filename and class name.
 
-## 📌 Learning Goals
+---
 
-Through these practice questions, I am working on:
+## Learning Goals
 
-- Improving Java programming fundamentals.
-- Understanding real-world problem statements.
-- Applying conditional logic to solve problems.
-- Understanding different control flow structures.
-- Learning arrays and two-dimensional arrays.
-- Practicing matrix traversal and rotation.
-- Developing step-by-step problem-solving approaches.
-- Writing clean and readable Java code.
-- Learning Git and GitHub for maintaining code and tracking progress.
+Through these practice questions, I aim to:
 
-## 👨‍💻 Author
+- Strengthen my Java programming fundamentals.
+- Improve logical thinking and problem-solving skills.
+- Understand and apply conditional statements and control flow.
+- Practice calculations involving dates, time, and numerical conditions.
+- Work with arrays and two-dimensional matrices.
+- Write readable, organized, and maintainable Java programs.
+- Use Git and GitHub to track and manage my practice work.
+
+---
+
+## Author
 
 **Sparsh Kashyap**
 
@@ -438,4 +330,4 @@ Through these practice questions, I am working on:
 
 ---
 
-*This repository will be updated regularly as I complete more programming practice questions during my training.*
+*This repository will be updated as I complete more programming practice questions during the training.*
