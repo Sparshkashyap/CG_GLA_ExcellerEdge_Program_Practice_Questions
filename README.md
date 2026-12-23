@@ -251,6 +251,97 @@ Zones Overlap: Yes | Overlap Area: 4.0 sq.m
 
 ---
 
+# Day 3: Arrays and Matrix Operations
+
+### 1. Spiral Clockwise 3x3 Warehouse Shelf Walk
+
+**Description:**
+
+Inside a 3-by-3 square shelf grid (`[[1,2,3],[4,5,6],[7,8,9]]`), inventory drone Zippy inspects every bin strictly along a clockwise inward spiral.
+
+Track top, bottom, left, and right boundaries narrowing inward until every cell has been visited once.
+
+**Requirements:**
+- Sweep the top row from left to right.
+- Sweep the right column from top to bottom.
+- Sweep the bottom row from right to left.
+- Sweep the left column from bottom to top.
+- Shrink the boundaries after each traversal.
+- Print all 9 visited bin numbers in spiral order.
+
+**Sample Input:**
+```text
+3x3 Grid: [[1, 2, 3], [4, 5, 6], [7, 8, 9]]
+```
+
+**Expected Output:**
+```text
+Spiral Order: [1, 2, 3, 6, 9, 8, 7, 4, 5]
+```
+
+**Java File:** `SpiralMatrixTraversal.java`
+
+---
+
+### 2. Grid 90-Degree Clockwise Floor Plan Rotator
+
+**Description:**
+
+Architect Diya rotates a 3-by-3 floor-plan grid (`[[1,2,3],[4,5,6],[7,8,9]]`) exactly 90 degrees clockwise so the top entrance faces right instead.
+
+Swap row and column positions, then reverse every row left-to-right to achieve a 90-degree clockwise rotation in place.
+
+**Requirements:**
+- First flip the matrix across its main diagonal (transpose).
+- Then reverse every row from left to right.
+- Perform the rotation in place.
+- Display all 3 rotated rows.
+
+**Sample Input:**
+```text
+Original: [[1, 2, 3], [4, 5, 6], [7, 8, 9]]
+```
+
+**Expected Output:**
+```text
+Rotated 90 Clockwise:
+[7, 4, 1]
+[8, 5, 2]
+[9, 6, 3]
+```
+
+**Java File:** `MatrixRotation.java`
+
+---
+
+### 3. Terrain Map Saddle-Point Lookout Spotter
+
+**Description:**
+
+Hiker Arjun searches a 3-by-3 elevation grid (`[[3,7,8],[9,11,13],[15,16,17]]`) for a special saddle lookout, a point that is strictly the lowest elevation in its own row and simultaneously the highest elevation in its own column.
+
+Check each row's minimum value and verify whether that exact cell is also the maximum in its column.
+
+**Requirements:**
+- Find the minimum value in each row.
+- Verify whether that value is the maximum in its column.
+- The cell must satisfy both conditions.
+- Print the saddle point value and its 1-based row and column position.
+
+**Sample Input:**
+```text
+Grid: [[3, 7, 8], [9, 11, 13], [15, 16, 17]]
+```
+
+**Expected Output:**
+```text
+Saddle Point: 15 at (Row 3, Col 1)
+```
+
+**Java File:** `SaddlePointFinder.java`
+
+---
+
 ## 🛠️ Technologies Used
 
 - Java
@@ -261,6 +352,8 @@ Zones Overlap: Yes | Overlap Area: 4.0 sq.m
 - Arithmetic Operations
 - Mathematical Functions
 - Scanner Class
+- Arrays and 2D Arrays
+- Matrix Traversal and Rotation
 - Git and GitHub
 
 ## 📁 Project Structure
@@ -280,42 +373,47 @@ BridgeLab_Practice_Questions/
 │   ├── HotelRoomTariffCalculator.java
 │   └── RectangleOverlapChecker.java
 │
+├── Day-03-Arrays-and-Matrix-Operations/
+│   ├── SpiralMatrixTraversal.java
+│   ├── MatrixRotation.java
+│   └── SaddlePointFinder.java
+│
 └── README.md
 ```
 
 ## ▶️ How to Run the Programs
 
-**Step 1:** Clone the repository.
+**Step 1: Clone the repository.**
 
 ```bash
 git clone https://github.com/Sparshkashyap/CG_GLA_ExcellerEdge_Program_Practice_Questions.git
 ```
 
-**Step 2:** Open the project folder.
+**Step 2: Open the project folder.**
 
 ```bash
 cd CG_GLA_ExcellerEdge_Program_Practice_Questions
 ```
 
-**Step 3:** Open the required day folder.
+**Step 3: Open the required day folder.**
 
 ```bash
-cd Day-02-Control-Flow-and-Conditional-Statements
+cd Day-03-Arrays-and-Matrix-Operations
 ```
 
-**Step 4:** Compile the Java file.
+**Step 4: Compile the Java file.**
 
 ```bash
-javac LoanApprovalChecker.java
+javac SpiralMatrixTraversal.java
 ```
 
-**Step 5:** Execute the program.
+**Step 5: Execute the program.**
 
 ```bash
-java LoanApprovalChecker
+java SpiralMatrixTraversal
 ```
 
-Follow the same process to run the other Java programs.
+Follow the same process to run the other Java programs. Replace the filename and class name with the program you want to execute.
 
 ## 📌 Learning Goals
 
@@ -325,6 +423,8 @@ Through these practice questions, I am working on:
 - Understanding real-world problem statements.
 - Applying conditional logic to solve problems.
 - Understanding different control flow structures.
+- Learning arrays and two-dimensional arrays.
+- Practicing matrix traversal and rotation.
 - Developing step-by-step problem-solving approaches.
 - Writing clean and readable Java code.
 - Learning Git and GitHub for maintaining code and tracking progress.
